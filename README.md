@@ -53,7 +53,7 @@ Claude와 Codex 같은 코딩 에이전트 사용을 전제로 합니다. 로컬
 
 ### 사용자 문서 작성
 
-본 문서 작성 전 `03_docs_template` 경로의 세 가지 문서를 작성합니다. 문서 작성 전 내용 구성은 독자 고려 / 주제 구성이 주를 이룹니다.
+본 문서 작성 전 `03_docs_template/02_users/`의 [독자](03_docs_template/02_users/01_readers.md), [주제](03_docs_template/02_users/02_themes.md), [아웃라인](03_docs_template/02_users/03_outline.md) 양식을 작성합니다. 문서 작성 전 내용 구성은 독자 고려 / 주제 구성이 주를 이룹니다.
 
 코딩 에이전트가 세 문서를 참고해 문서 구조 설계에 도움을 줄 수 있습니다. 
 
@@ -81,7 +81,7 @@ Claude와 Codex 같은 코딩 에이전트 사용을 전제로 합니다. 로컬
 | 테스트 결과 보고 | `verification-report-template.md` |
 | 사용자 결정 요청 | `blocker-decision-request-template.md` |
 
-모든 양식은 결과를 먼저 알리고, 한 문장에 한 가지 내용만 담도록 구성했습니다.
+모든 양식은 결과를 먼저 알리도록 구성했습니다. 한 문장은 하나의 핵심 주제를 다룹니다. 원인과 결과처럼 의미가 이어지는 내용은 한 문장으로 연결할 수 있습니다.
 
 ## 프로젝트 구조
 
@@ -95,7 +95,7 @@ Should_Developers_Write_Well/
 ├─ 03_docs_template/      # 문서 작성과 에이전트 출력 양식
 │  ├─ 01_agent/           # 에이전트용 출력 양식
 │  └─ 02_users/           # 문서 작성자용 구조 설계 양식
-├─ 04_agent_guideline/    # 문서 리뷰 에이전트 지침 / AGENTS.md & CLAUDE.md 
+├─ 04_agent_guideline/    # AGENTS_Doc_Review.md, CLAUDE_Doc_Review.md
 └─ docs/                  # 기능 구현 문서와 에이전트 보고서 저장 위치
 ```
 

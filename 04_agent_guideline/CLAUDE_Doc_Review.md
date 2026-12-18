@@ -28,7 +28,7 @@ Then select the reading mode.
 
 ### Reference document
 
-Also read the base checklist and one matching detail checklist:
+Also read the base checklist and the matching detail checklist. Apply one detail checklist by default; when a combination is specified, follow its order:
 
 1. `02_checklists/10_reference_documents/10_reference_base.md`
 2. Detail type
@@ -43,7 +43,7 @@ All detail files are in `02_checklists/10_reference_documents/`.
 
 ### Reading document
 
-Also read the base checklist and one matching detail checklist:
+Also read the base checklist and the matching detail checklist. Apply one detail checklist by default; when a combination is specified, follow its order:
 
 1. `02_checklists/20_reading_documents/20_reading_base.md`
 2. Detail type
@@ -51,6 +51,7 @@ Also read the base checklist and one matching detail checklist:
    - Model development report: apply `21_development_report.md` first, then `24_model_development_report.md`
    - Product proposal: `22_product_proposal.md`
    - Technical blog: `23_technical_blog.md`
+   - Technical design document: `25_technical_design_document.md`
 
 All detail files are in `02_checklists/20_reading_documents/`.
 
@@ -79,6 +80,8 @@ Lead the final result with the outcome and include:
 - `확인 필요` items and their reasons, or state that there are none;
 - whether the source was edited and which files changed.
 
-If the user asks to save a review report as Markdown, first read `03_docs_template/01_agent/document-review-report-template.md` and follow its format. Replace or remove template guidance and example rows with the actual result. Omit `제안 구조` when no structural change is necessary.
+If the user asks to save a review report as Markdown without specifying a format, first read `03_docs_template/01_agent/document-review-report-template.md` and follow its format. Replace or remove template guidance and example rows with the actual result. Omit `제안 구조` when no structural change is necessary.
+
+Follow the output format specified by the user. If none is specified, select a template for the deliverable's purpose from the agent output template list in `README.md` and read the template file.
 
 The task is complete only when all selected checklists were applied, review and revision boundaries were preserved, headings were validated, and every required confirmation was reported.
