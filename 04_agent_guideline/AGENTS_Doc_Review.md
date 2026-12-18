@@ -51,6 +51,7 @@
    - 모델 개발 업무 보고서: `21_development_report.md`를 먼저 적용한 뒤 `24_model_development_report.md`를 추가 적용
    - 프로덕트 제안서: `22_product_proposal.md`
    - 기술 블로그: `23_technical_blog.md`
+   - 기술 설계 문서: `25_technical_design_document.md`
 
 모든 세부 유형 파일은 `02_checklists/20_reading_documents/` 아래에 있다.
 

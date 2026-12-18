@@ -51,6 +51,7 @@ Also read the base checklist and one matching detail checklist:
    - Model development report: apply `21_development_report.md` first, then `24_model_development_report.md`
    - Product proposal: `22_product_proposal.md`
    - Technical blog: `23_technical_blog.md`
+   - Technical design document: `25_technical_design_document.md`
 
 All detail files are in `02_checklists/20_reading_documents/`.
 
